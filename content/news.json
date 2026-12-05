@@ -1,0 +1,47 @@
+[
+  {
+    "id": "sample-news-1",
+    "sample": true,
+    "date": "2026-11-28",
+    "sourceName": "SAMPLE",
+    "sourceUrl": "https://example.com/pr-sample-news-1",
+    "title": {
+      "sq": "Titulli i lajmit 1",
+      "en": "News title 1"
+    },
+    "summary": {
+      "sq": "Përmbledhje shembull. Zëvendësojeni me lajmin nga përmbledhja javore dhe vendosni lidhjen e burimit.",
+      "en": "Sample summary. Replace this with the item from the weekly briefing and add the source link."
+    }
+  },
+  {
+    "id": "sample-news-2",
+    "sample": true,
+    "date": "2026-11-14",
+    "sourceName": "SAMPLE",
+    "sourceUrl": "https://example.com/pr-sample-news-2",
+    "title": {
+      "sq": "Titulli i lajmit 2",
+      "en": "News title 2"
+    },
+    "summary": {
+      "sq": "Përmbledhje shembull. Ky tekst nuk është një lajm i vërtetë.",
+      "en": "Sample summary. This text is not a real news item."
+    }
+  },
+  {
+    "id": "sample-news-3",
+    "sample": true,
+    "date": "2026-10-30",
+    "sourceName": "SAMPLE",
+    "sourceUrl": "https://example.com/pr-sample-news-3",
+    "title": {
+      "sq": "Titulli i lajmit 3",
+      "en": "News title 3"
+    },
+    "summary": {
+      "sq": "Përmbledhje shembull. Fshijeni kur të shtoni lajmin e parë të vërtetë.",
+      "en": "Sample summary. Remove this when the first real item is added."
+    }
+  }
+]
