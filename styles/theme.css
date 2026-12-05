@@ -1,0 +1,50 @@
+/* Theme A — "Kuvendi"
+   All brand colors and font stacks live in this file.
+   To restyle the site later, change the values below.
+   Do not scatter hex colors through components.
+
+   Palette:
+   - primary navy  #20267A
+   - dark navy     #151A55
+   - star yellow   #F4DC3C  (use sparingly)
+   - text          #1B1F3B
+   - light ground  #F4F5FA
+   - white         #FFFFFF
+
+   Fonts (loaded with next/font in app/[locale]/layout.tsx, Latin Extended):
+   - Libre Baskerville — headings
+   - IBM Plex Sans — body
+*/
+
+@import "tailwindcss";
+
+:root {
+  --pr-navy: #20267a;
+  --pr-navy-dark: #151a55;
+  --pr-gold: #f4dc3c;
+  --pr-ink: #1b1f3b;
+  --pr-paper: #f4f5fa;
+  --pr-white: #ffffff;
+
+  /* Derived from the palette above so borders and secondary text stay in family. */
+  --pr-muted: color-mix(in srgb, var(--pr-ink) 68%, var(--pr-white));
+  --pr-line: color-mix(in srgb, var(--pr-navy) 16%, var(--pr-white));
+  --pr-placeholder: color-mix(in srgb, var(--pr-navy) 12%, var(--pr-paper));
+
+  --pr-font-display: var(--font-libre), "Libre Baskerville", "Palatino Linotype", Palatino, serif;
+  --pr-font-body: var(--font-plex), "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+
+@theme inline {
+  --color-navy: var(--pr-navy);
+  --color-navy-dark: var(--pr-navy-dark);
+  --color-gold: var(--pr-gold);
+  --color-ink: var(--pr-ink);
+  --color-paper: var(--pr-paper);
+  --color-white: var(--pr-white);
+  --color-muted: var(--pr-muted);
+  --color-line: var(--pr-line);
+  --color-placeholder: var(--pr-placeholder);
+  --font-sans: var(--pr-font-body);
+  --font-display: var(--pr-font-display);
+}
