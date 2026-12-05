@@ -1,0 +1,47 @@
+[
+  {
+    "id": "sample-link-1",
+    "sample": true,
+    "date": "2026-11-18",
+    "sourceName": "SAMPLE",
+    "url": "https://example.com/pr-sample-coverage-1",
+    "title": {
+      "sq": "Titulli i përzgjedhur 1",
+      "en": "Curated title 1"
+    },
+    "summary": {
+      "sq": "Përmbledhje e shkurtër shembull e një mbulimi të jashtëm.",
+      "en": "Short sample summary of a piece of external coverage."
+    }
+  },
+  {
+    "id": "sample-link-2",
+    "sample": true,
+    "date": "2026-11-05",
+    "sourceName": "SAMPLE",
+    "url": "https://example.com/pr-sample-coverage-2",
+    "title": {
+      "sq": "Titulli i përzgjedhur 2",
+      "en": "Curated title 2"
+    },
+    "summary": {
+      "sq": "Përmbledhje e shkurtër shembull. Nuk është një artikull i vërtetë.",
+      "en": "Short sample summary. This is not a real article."
+    }
+  },
+  {
+    "id": "sample-link-3",
+    "sample": true,
+    "date": "2026-10-12",
+    "sourceName": "SAMPLE",
+    "url": "https://example.com/pr-sample-coverage-3",
+    "title": {
+      "sq": "Titulli i intervistës shembull",
+      "en": "Sample interview title"
+    },
+    "summary": {
+      "sq": "Përmbledhje e shkurtër shembull e një interviste.",
+      "en": "Short sample summary of an interview."
+    }
+  }
+]
