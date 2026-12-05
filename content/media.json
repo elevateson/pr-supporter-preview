@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sample-media-event",
+    "sample": true,
+    "date": "2026-11-22",
+    "type": "event",
+    "sourceUrl": "https://example.com/pr-sample-event",
+    "title": {
+      "sq": "Titulli i eventit shembull",
+      "en": "Sample event title"
+    },
+    "summary": {
+      "sq": "Përshkrim shembull i një eventi. Nuk është një aktivitet i shpallur.",
+      "en": "Sample description of an event. This is not a real announcement."
+    }
+  },
+  {
+    "id": "sample-media-press",
+    "sample": true,
+    "date": "2026-11-08",
+    "type": "press",
+    "sourceUrl": "https://example.com/pr-sample-press",
+    "title": {
+      "sq": "Titulli i shtypit shembull",
+      "en": "Sample press title"
+    },
+    "summary": {
+      "sq": "Përshkrim shembull i një materiali shtypi.",
+      "en": "Sample description of a press item."
+    }
+  },
+  {
+    "id": "sample-media-video",
+    "sample": true,
+    "date": "2026-10-25",
+    "type": "video",
+    "sourceUrl": "https://example.com/pr-sample-video",
+    "title": {
+      "sq": "Titulli i videos shembull",
+      "en": "Sample video title"
+    },
+    "summary": {
+      "sq": "Përshkrim shembull i një videoje.",
+      "en": "Sample description of a video."
+    }
+  },
+  {
+    "id": "sample-media-photo",
+    "sample": true,
+    "date": "2026-10-02",
+    "type": "photo",
+    "sourceUrl": "https://example.com/pr-sample-photo",
+    "title": {
+      "sq": "Titulli i fotos shembull",
+      "en": "Sample photo title"
+    },
+    "summary": {
+      "sq": "Përshkrim shembull i një fotografie.",
+      "en": "Sample description of a photograph."
+    }
+  }
+]

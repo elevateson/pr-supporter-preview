@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "defaultTitle": "Partia Republikane e Shqipërisë",
+    "titleSuffix": "Partia Republikane e Shqipërisë",
+    "defaultDescription": "Projekt mbështetësish, version prove. Jo faqja zyrtare e Partisë Republikane të Shqipërisë."
+  },
+  "common": {
+    "partyName": "Partia Republikane e Shqipërisë",
+    "partyNameOther": "Republican Party of Albania",
+    "supporterLabel": "Faqe mbështetësish",
+    "banner": "Projekt mbështetësish – version prove. Jo faqja zyrtare e Partisë Republikane.",
+    "skip": "Kalo te përmbajtja",
+    "menu": "Menyja",
+    "close": "Mbyll",
+    "sample": "SHEMBULL",
+    "xLabel": "X, llogaria ende nuk është vendosur"
+  },
+  "language": {
+    "label": "Gjuha"
+  },
+  "nav": {
+    "home": "Kryefaqja",
+    "about": "Rreth nesh",
+    "leadership": "Drejtuesit",
+    "platform": "Programi",
+    "news": "Lajme",
+    "media": "Media",
+    "join": "Bashkohu",
+    "contact": "Kontakt"
+  },
+  "footer": {
+    "privacy": "Privatësia",
+    "aboutThisPage": "Rreth kësaj faqeje",
+    "contact": "Kontakt",
+    "disclaimer": "Kjo është një faqe e pavarur e mbështetësve dhe nuk është faqja zyrtare e Partisë Republikane të Shqipërisë. Ajo nuk flet në emër të partisë, të kryetarit të saj apo të ndonjë drejtuesi partiak. Logoja e partisë shfaqet vetëm si model; përdorimi publik kërkon autorizim nga partia."
+  },
+  "home": {
+    "metaTitle": "Kryefaqja",
+    "metaDescription": "Projekt mbështetësish për Partinë Republikane të Shqipërisë. Version prove, jo faqja zyrtare.",
+    "eyebrow": "Që nga 10 janari 1991",
+    "headline": "Histori, qëndrime dhe lajme, të mbështetura në burime publike të verifikuara.",
+    "learnMore": "Mëso më shumë",
+    "joinVolunteer": "Bashkohu si vullnetar",
+    "tilesLabel": "Hyrje të shpejta",
+    "newsTile": "Lajmet e fundit",
+    "newsTileText": "Lajmet e fundit, secili me datë dhe me burim.",
+    "newsTileCta": "Shiko lajmet",
+    "mediaTile": "Media në pah",
+    "mediaTileText": "Foto, video, shtypi dhe evente, së bashku me lidhje të përzgjedhura.",
+    "mediaTileCta": "Hap median",
+    "snapshotTitle": "Pamje e drejtuesve",
+    "latestNews": "Lajmet e fundit",
+    "latestNewsLede": "Çdo lajm me burim dhe datë.",
+    "allNews": "Të gjitha lajmet",
+    "latestMedia": "Media e fundit",
+    "latestMediaLede": "Më të rejat në krye. Foto, video, shtypi dhe evente.",
+    "volunteerTitle": "Bashkohu si vullnetar",
+    "volunteerText": "Regjistrim interesi me pëlqim të shprehur. Nuk është anëtarësim në parti.",
+    "volunteerCta": "Regjistrohu"
+  },
+  "about": {
+    "metaTitle": "Rreth nesh",
+    "metaDescription": "Fakte të cituara për Partinë Republikane të Shqipërisë.",
+    "title": "Rreth nesh",
+    "lede": "Këtu janë vetëm faktet e cituara. Nuk është shtuar asnjë fakt përtej këtyre burimeve.",
+    "facts": [
+      {
+        "text": "Partia Republikane e Shqipërisë u themelua më 10 janar 1991 nga shkrimtari Sabri Godo.",
+        "cites": [1]
+      },
+      {
+        "text": "Që nga viti 1997 kryetari i saj është Fatmir Mediu.",
+        "cites": [2]
+      },
+      {
+        "text": "Në zgjedhjet parlamentare të vitit 2025 partia garoi brenda Aleancës për Shqipërinë Madhështore, të udhëhequr nga Partia Demokratike, dhe mban 1 nga 140 mandatet. Mandatin e mban Fatmir Mediu, nga lista e koalicionit në Tiranë.",
+        "cites": [3, 4]
+      },
+      {
+        "text": "Në maj 2023 partia mori 34 nga 1.613 vende në këshillat vendorë.",
+        "cites": [5]
+      }
+    ],
+    "sourcesTitle": "Burimet",
+    "sources": [
+      {
+        "n": 1,
+        "label": "Wikipedia — Partia Republikane e Shqipërisë",
+        "url": "https://en.wikipedia.org/wiki/Republican_Party_of_Albania"
+      },
+      {
+        "n": 2,
+        "label": "Wikipedia — Fatmir Mediu",
+        "url": "https://en.wikipedia.org/wiki/Fatmir_Mediu"
+      },
+      {
+        "n": 3,
+        "label": "Wikipedia — Zgjedhjet parlamentare në Shqipëri, 2025",
+        "url": "https://en.wikipedia.org/wiki/2025_Albanian_parliamentary_election"
+      },
+      {
+        "n": 4,
+        "label": "ATSH — KQZ ndan mandatet e 11 majit për qarkun e Tiranës",
+        "url": "https://ata.gov.al/2025/07/23/kqz-ndan-mandatet-e-11-majit-per-qarkun-e-tiranes/"
+      },
+      {
+        "n": 5,
+        "label": "Reporter.al",
+        "url": "https://www.reporter.al"
+      }
+    ]
+  },
+  "leadership": {
+    "metaTitle": "Drejtuesit",
+    "metaDescription": "Kryetari Fatmir Mediu dhe vende për drejtues të tjerë, ende të pakonfirmuara.",
+    "title": "Drejtuesit",
+    "lede": "Karta e kryetarit është një draft mbështetësish, me burime. Tri kartat e tjera janë për t'u konfirmuar.",
+    "draftLabel": "Draft mbështetësish",
+    "name": "Fatmir Mediu",
+    "titleRole": "Kryetar",
+    "bio": "Fatmir Mediu (l. 1967, Durrës) është kryetar i Partisë Republikane të Shqipërisë që nga viti 1997 dhe deputet i Kuvendit të Shqipërisë që nga viti 2001. Ka qenë ministr i Mbrojtjes (2005–2008) dhe ministr i Mjedisit, Pyjeve dhe Administrimit të Ujërave (2009–2013), dhe në vitin 2025 u rizgjodh deputet në kuadër të koalicionit Aleanca për Shqipërinë Madhështore.",
+    "photoPending": "Foto për t'u vendosur",
+    "pageLink": "Shiko drejtuesit",
+    "unconfirmed": "Për t'u konfirmuar",
+    "unconfirmedNote": "Emri, detyra dhe biografia do të vendosen kur të vijë drafti i burimeve.",
+    "sources": [
+      {
+        "n": 1,
+        "label": "CV zyrtare — Kuvendi i Shqipërisë",
+        "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202409180939361166FATMIR%20MEDIU.pdf"
+      },
+      {
+        "n": 2,
+        "label": "Biografi — Asambleja Parlamentare e NATO-s",
+        "url": "https://www.nato-pa.int/members/mediu-fatmir"
+      },
+      {
+        "n": 3,
+        "label": "Ndarja e mandateve, 2025 — ATSH",
+        "url": "https://ata.gov.al/2025/07/23/kqz-ndan-mandatet-e-11-majit-per-qarkun-e-tiranes/"
+      }
+    ]
+  },
+  "platform": {
+    "metaTitle": "Programi",
+    "metaDescription": "Programi është për t'u shtuar. Së shpejti.",
+    "title": "Programi",
+    "lede": "Teksti i programit nuk është vendosur ende në këtë version prove.",
+    "soon": "Së shpejti",
+    "body": "Së shpejti. Teksti i programit do të vendoset këtu kur të jetë gati drafti i mbështetur në burime."
+  },
+  "news": {
+    "metaTitle": "Lajme",
+    "metaDescription": "Listë lajmesh shembull, gati për t'u mbushur nga përmbledhja javore.",
+    "title": "Lajme",
+    "lede": "Çdo lajm ka datë, përmbledhje dhe lidhje burimi. Zërat e shënuar SHEMBULL nuk janë lajme të vërteta.",
+    "readSource": "Lexo burimin"
+  },
+  "media": {
+    "metaTitle": "Media",
+    "metaDescription": "Foto, video, shtypi, evente dhe lidhje të përzgjedhura. Zërat aktualë janë shembull.",
+    "title": "Media",
+    "lede": "Më të rejat në krye. Filtro sipas llojit. Lidhjet e përzgjedhura janë poshtë.",
+    "all": "Të gjitha",
+    "photo": "Foto",
+    "video": "Video",
+    "press": "Shtypi",
+    "event": "Evente",
+    "curated": "Lidhje të përzgjedhura",
+    "empty": "Nuk ka materiale për këtë filtër.",
+    "filtersLabel": "Filtro median"
+  },
+  "join": {
+    "metaTitle": "Bashkohu",
+    "metaDescription": "Kërkesë për dhurim, vullnetarizëm dhe interes për anëtarësim. Version prove: asgjë nuk dërgohet.",
+    "title": "Bashkohu",
+    "lede": "Tri mënyra për të shprehur interes. Asnjëra nuk përfshin pagesë, dhe në këtë version prove asnjë e dhënë nuk dërgohet.",
+    "privacyTitle": "Shënim privatësie",
+    "privacy": "Ky version prove nuk ruan dhe nuk dërgon asnjë të dhënë që shkruani këtu. Mos vendosni të dhëna të ndjeshme. Kur faqja të jetë aktive, një shënim i plotë privatësie do ta zëvendësojë këtë tekst.",
+    "notice": "Version prove. Asgjë nuk u dërgua dhe asgjë nuk u ruajt.",
+    "requiredError": "Plotësoni të gjitha fushat e detyruara.",
+    "consentError": "Shënoni kutinë e pëlqimit. Ajo është e pazgjedhur qëllimisht.",
+    "submit": "Dërgo",
+    "name": "Emri",
+    "email": "Email",
+    "message": "Mesazhi",
+    "city": "Qyteti",
+    "role": "Roli",
+    "rolePlaceholder": "Zgjidhni një rol",
+    "donationTitle": "Kërkesë për dhurim",
+    "donationNote": "Kjo është vetëm një kërkesë informimi. Nuk pranohet asnjë pagesë dhe nuk kërkohet asnjë kartë.",
+    "volunteerTitle": "Vullnetarizëm",
+    "volunteerNote": "Zgjidhni një rol dhe lini interesin. Rolet janë shembull.",
+    "rolesNote": "Rolet më poshtë janë shembull dhe presin konfirmim.",
+    "roles": [
+      { "id": "events", "label": "Mbështetje në aktivitete" },
+      { "id": "communications", "label": "Komunikim" },
+      { "id": "local", "label": "Kontakte në qytet" }
+    ],
+    "memberTitle": "Anëtarësim",
+    "memberNote": "Kjo shpreh vetëm interes. Nuk hap një regjistrim anëtarësie.",
+    "consent": "Pranoj të shpreh interes për anëtarësim dhe konfirmoj se e kam lexuar shënimin e privatësisë. E kuptoj që në këtë version prove kërkesa nuk dërgohet."
+  },
+  "contact": {
+    "metaTitle": "Kontakt",
+    "metaDescription": "Kontaktet janë për t'u konfirmuar.",
+    "title": "Kontakt",
+    "lede": "Të dhënat e kontaktit janë për t'u konfirmuar.",
+    "body": "Adresa, telefoni dhe emaili do të vendosen këtu kur të jenë konfirmuar. Deri atëherë, kjo faqe nuk ofron një kanal kontakti."
+  },
+  "notFound": {
+    "title": "Faqja nuk u gjet",
+    "body": "Kjo faqe nuk ekziston në versionin prove."
+  }
+}
