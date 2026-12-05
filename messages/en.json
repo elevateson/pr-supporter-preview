@@ -1,0 +1,215 @@
+{
+  "meta": {
+    "defaultTitle": "Republican Party of Albania",
+    "titleSuffix": "Republican Party of Albania",
+    "defaultDescription": "Supporter project, test version. Not the official site of the Republican Party of Albania."
+  },
+  "common": {
+    "partyName": "Republican Party of Albania",
+    "partyNameOther": "Partia Republikane e Shqipërisë",
+    "supporterLabel": "Supporter page",
+    "banner": "Supporter project – test version. Not the official site of the Republican Party of Albania.",
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "close": "Close",
+    "sample": "SAMPLE",
+    "xLabel": "X, account not yet set"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "leadership": "Leadership",
+    "platform": "Platform",
+    "news": "News",
+    "media": "Media",
+    "join": "Join",
+    "contact": "Contact"
+  },
+  "footer": {
+    "privacy": "Privacy",
+    "aboutThisPage": "About this page",
+    "contact": "Contact",
+    "disclaimer": "This is an independent supporter page and is not the official website of the Republican Party of Albania. It does not speak for the party, its chairman, or any party official. The party emblem is shown only as a stand-in; public use requires authorization from the party."
+  },
+  "home": {
+    "metaTitle": "Home",
+    "metaDescription": "A supporter project for the Republican Party of Albania. Test version, not the official site.",
+    "eyebrow": "Since 10 January 1991",
+    "headline": "History, positions and news, grounded in verified public sources.",
+    "learnMore": "Learn more",
+    "joinVolunteer": "Join as a volunteer",
+    "tilesLabel": "Quick entry",
+    "newsTile": "Latest news",
+    "newsTileText": "The latest items, each with a date and a source.",
+    "newsTileCta": "See the news",
+    "mediaTile": "Media highlight",
+    "mediaTileText": "Photos, video, press and events, with curated links.",
+    "mediaTileCta": "Open media",
+    "snapshotTitle": "Leadership snapshot",
+    "latestNews": "Latest news",
+    "latestNewsLede": "Each item has a source and a date.",
+    "allNews": "All news",
+    "latestMedia": "Latest media",
+    "latestMediaLede": "Newest first. Photos, video, press and events.",
+    "volunteerTitle": "Join as a volunteer",
+    "volunteerText": "Register interest with explicit consent. This is not party membership.",
+    "volunteerCta": "Register"
+  },
+  "about": {
+    "metaTitle": "About",
+    "metaDescription": "Cited facts about the Republican Party of Albania.",
+    "title": "About",
+    "lede": "Only the cited facts are given here. Nothing has been added beyond these sources.",
+    "facts": [
+      {
+        "text": "The Republican Party of Albania was founded on 10 January 1991 by the writer Sabri Godo.",
+        "cites": [1]
+      },
+      {
+        "text": "Fatmir Mediu has chaired the party since 1997.",
+        "cites": [2]
+      },
+      {
+        "text": "In the 2025 parliamentary election the party ran inside the Democratic Party-led Alliance for a Magnificent Albania (Aleanca për Shqipërinë Madhështore) and holds 1 of 140 seats. The seat is held by Fatmir Mediu, from the coalition list in Tirana.",
+        "cites": [3, 4]
+      },
+      {
+        "text": "In May 2023 the party won 34 of 1,613 local council seats.",
+        "cites": [5]
+      }
+    ],
+    "sourcesTitle": "Sources",
+    "sources": [
+      {
+        "n": 1,
+        "label": "Wikipedia — Republican Party of Albania",
+        "url": "https://en.wikipedia.org/wiki/Republican_Party_of_Albania"
+      },
+      {
+        "n": 2,
+        "label": "Wikipedia — Fatmir Mediu",
+        "url": "https://en.wikipedia.org/wiki/Fatmir_Mediu"
+      },
+      {
+        "n": 3,
+        "label": "Wikipedia — 2025 Albanian parliamentary election",
+        "url": "https://en.wikipedia.org/wiki/2025_Albanian_parliamentary_election"
+      },
+      {
+        "n": 4,
+        "label": "ATSH — seat allocation for the Tirana district, 11 May election",
+        "url": "https://ata.gov.al/2025/07/23/kqz-ndan-mandatet-e-11-majit-per-qarkun-e-tiranes/"
+      },
+      {
+        "n": 5,
+        "label": "Reporter.al",
+        "url": "https://www.reporter.al"
+      }
+    ]
+  },
+  "leadership": {
+    "metaTitle": "Leadership",
+    "metaDescription": "Chairman Fatmir Mediu, and places for other leaders still to be confirmed.",
+    "title": "Leadership",
+    "lede": "The chairman's card is a supporter draft, with sources. The other three cards are to be confirmed.",
+    "draftLabel": "Supporter draft",
+    "name": "Fatmir Mediu",
+    "titleRole": "Chairman",
+    "bio": "Fatmir Mediu (b. 1967, Durrës) has chaired the Republican Party of Albania since 1997 and has been a member of the Assembly of Albania since 2001. He served as Minister of Defence (2005–2008) and Minister of Environment, Forests and Water Administration (2009–2013), and was re-elected to parliament in 2025 within the Alliance for a Magnificent Albania.",
+    "photoPending": "Photo to be added",
+    "pageLink": "View leadership",
+    "unconfirmed": "To be confirmed",
+    "unconfirmedNote": "The name, role and biography will be added when the sourced draft arrives.",
+    "sources": [
+      {
+        "n": 1,
+        "label": "Official CV — Assembly of Albania",
+        "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202409180939361166FATMIR%20MEDIU.pdf"
+      },
+      {
+        "n": 2,
+        "label": "Biography — NATO Parliamentary Assembly",
+        "url": "https://www.nato-pa.int/members/mediu-fatmir"
+      },
+      {
+        "n": 3,
+        "label": "Seat allocation, 2025 — ATSH",
+        "url": "https://ata.gov.al/2025/07/23/kqz-ndan-mandatet-e-11-majit-per-qarkun-e-tiranes/"
+      }
+    ]
+  },
+  "platform": {
+    "metaTitle": "Platform",
+    "metaDescription": "The platform text is not published on this test version yet.",
+    "title": "Platform",
+    "lede": "The platform text is not on this test version yet.",
+    "soon": "Coming soon",
+    "body": "Coming soon. The platform text will be placed here when the sourced draft is ready."
+  },
+  "news": {
+    "metaTitle": "News",
+    "metaDescription": "Sample news list, ready to be filled from the weekly briefing.",
+    "title": "News",
+    "lede": "Every item has a date, a summary and a source link. Items marked SAMPLE are not real news.",
+    "readSource": "Read the source"
+  },
+  "media": {
+    "metaTitle": "Media",
+    "metaDescription": "Photos, video, press, events and curated links. Current entries are samples.",
+    "title": "Media",
+    "lede": "Newest first. Filter by type. Curated links are below.",
+    "all": "All",
+    "photo": "Photos",
+    "video": "Video",
+    "press": "Press",
+    "event": "Events",
+    "curated": "Curated links",
+    "empty": "There is nothing for this filter.",
+    "filtersLabel": "Filter media"
+  },
+  "join": {
+    "metaTitle": "Join",
+    "metaDescription": "Donation inquiry, volunteering and membership interest. Test version: nothing is sent.",
+    "title": "Support and join",
+    "lede": "Three ways to register interest. None of them involves a payment, and in this test version nothing is sent.",
+    "privacyTitle": "Privacy note",
+    "privacy": "This test version does not store or send anything you type here. Do not enter sensitive information. When the site is active, a full privacy note will replace this text.",
+    "notice": "Test version. Nothing was submitted and nothing was stored.",
+    "requiredError": "Please complete every required field.",
+    "consentError": "Tick the consent box. It is left unticked on purpose.",
+    "submit": "Send",
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "city": "City",
+    "role": "Role",
+    "rolePlaceholder": "Choose a role",
+    "donationTitle": "Donation inquiry",
+    "donationNote": "This is an inquiry only. No payment is accepted and no card is requested.",
+    "volunteerTitle": "Volunteering",
+    "volunteerNote": "Choose a role and leave your interest. The roles are samples.",
+    "rolesNote": "The roles below are samples and await confirmation.",
+    "roles": [
+      { "id": "events", "label": "Event support" },
+      { "id": "communications", "label": "Communications" },
+      { "id": "local", "label": "Local outreach" }
+    ],
+    "memberTitle": "Membership",
+    "memberNote": "This only registers interest. It does not open a membership record.",
+    "consent": "I agree to register interest in membership and I confirm that I have read the privacy note. I understand that in this test version the request is not sent."
+  },
+  "contact": {
+    "metaTitle": "Contact",
+    "metaDescription": "Contact details are still to be confirmed.",
+    "title": "Contact",
+    "lede": "Contact details are to be confirmed.",
+    "body": "The address, phone number and email will be placed here once they are confirmed. Until then, this page does not offer a contact channel."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "This page does not exist on the test version."
+  }
+}
